@@ -1,0 +1,361 @@
+questions:
+  - id: 1
+    question: "What is the primary goal of imitation learning in Unity ML-Agents?"
+    options:
+      - "To create 3D models"
+      - "To imitate user interface elements"
+      - "To train agents by mimicking recorded player behavior"
+      - "To create physics simulations"
+      - "None of these"
+    correct_answer: "To train agents by mimicking recorded player behavior"
+  - id: 2
+    question: "Which of the following is a critical step in imitation learning?"
+    options:
+      - "Generating a terrain"
+      - "Recording a player demo"
+      - "Using ray tracing"
+      - "Compiling assets"
+      - "None of these"
+    correct_answer: "Recording a player demo"
+  - id: 3
+    question: "Which tool is essential for developing Cardboard VR games in Unity?"
+    options:
+      - "SteamVR SDK"
+      - "Oculus Integration"
+      - "Google VR SDK (GVR)"
+      - "HTC Vive SDK"
+      - "None of these"
+    correct_answer: "Google VR SDK (GVR)"
+  - id: 4
+    question: "What is the main use of the Google Cardboard platform?"
+    options:
+      - "Creating AR applications"
+      - "Developing high-end desktop VR"
+      - "Affordable mobile VR experiences"
+      - "Game console VR"
+      - "None of these"
+    correct_answer: "Affordable mobile VR experiences"
+  - id: 5
+    question: "In the Whack-a-Mole Unity game, what kind of gameplay is being simulated?"
+    options:
+      - "Survival combat"
+      - "Quick reflex and timing interaction"
+      - "First-person exploration"
+      - "Puzzle solving"
+      - "None of these"
+    correct_answer: "Quick reflex and timing interaction"
+  - id: 6
+    question: "Which software is introduced for 3D modeling in Lecture 10?"
+    options:
+      - "Unity"
+      - "Maya"
+      - "Cinema 4D"
+      - "Blender"
+      - "None of these"
+    correct_answer: "Blender"
+  - id: 7
+    question: "What Blender feature is used to create symmetry in 3D models?"
+    options:
+      - "Layering"
+      - "Shading"
+      - "Mirroring"
+      - "Texturing"
+      - "None of these"
+    correct_answer: "Mirroring"
+  - id: 8
+    question: "What does the 'Emulate Numpad' setting in Blender help with?"
+    options:
+      - "Changing model color"
+      - "Switching rendering modes"
+      - "Controlling camera views using a regular keyboard"
+      - "Animating objects"
+      - "None of these"
+    correct_answer: "Controlling camera views using a regular keyboard"
+  - id: 9
+    question: "What is the benefit of using a demo recording in imitation learning?"
+    options:
+      - "To render high-resolution graphics"
+      - "To enable the AI to replicate the player’s actions"
+      - "To record user feedback"
+      - "To analyze textures"
+      - "None of these"
+    correct_answer: "To enable the AI to replicate the player’s actions"
+  - id: 10
+    question: "Which hardware platform is typically used to test Google Cardboard apps?"
+    options:
+      - "High-end gaming PC"
+      - "AR headset"
+      - "Android/iOS smartphone"
+      - "VR treadmill"
+      - "None of these"
+    correct_answer: "Android/iOS smartphone"
+  - id: 11
+    question: "What is the main concept behind Reinforcement Learning (RL)?"
+    options:
+      - "Learning from a teacher"
+      - "Learning from labeled data"
+      - "Learning through rewards and punishments"
+      - "Learning by memorizing data"
+      - "None of these"
+    correct_answer: "Learning through rewards and punishments"
+  - id: 12
+    question: "Which library was used in the Taxi-v2 environment for Q-learning demonstration?"
+    options:
+      - "Keras"
+      - "TensorFlow"
+      - "PyTorch"
+      - "Numpy"
+      - "None of these"
+    correct_answer: "Numpy"
+  - id: 13
+    question: "What is a Q-table used for in Q-learning?"
+    options:
+      - "To store raw input data"
+      - "To store environment graphics"
+      - "To map state-action pairs to expected rewards"
+      - "To define neural network layers"
+      - "None of these"
+    correct_answer: "To map state-action pairs to expected rewards"
+  - id: 14
+    question: "Which platform is used in Unity for integrating machine learning into games?"
+    options:
+      - "Unity AI Tools"
+      - "Unity ML-Agents"
+      - "Unity Analytics"
+      - "Unity AI Manager"
+      - "None of these"
+    correct_answer: "Unity ML-Agents"
+  - id: 15
+    question: "What is the purpose of the 'academy' in Unity ML-Agents?"
+    options:
+      - "To render 3D models"
+      - "To track player progress"
+      - "To coordinate training between agents and environments"
+      - "To store game settings"
+      - "None of these"
+    correct_answer: "To coordinate training between agents and environments"
+  - id: 16
+    question: "In the AI Taxi Challenge, what was the goal of the trained taxi?"
+    options:
+      - "To avoid pedestrians"
+      - "To drive randomly"
+      - "To pick up and drop off passengers efficiently"
+      - "To follow another car"
+      - "None of these"
+    correct_answer: "To pick up and drop off passengers efficiently"
+  - id: 17
+    question: "In Unity ML-Agents, how do you reward the agent for desired behavior?"
+    options:
+      - "Using Unity UI"
+      - "By setting reward logic in the environment"
+      - "By creating new GameObjects"
+      - "Using particle systems"
+      - "None of these"
+    correct_answer: "By setting reward logic in the environment"
+  - id: 18
+    question: "What is the purpose of 'training a model' in Unity ML-Agents?"
+    options:
+      - "To make the game faster"
+      - "To improve 3D rendering"
+      - "To enable the agent to learn behavior from experience"
+      - "To save memory"
+      - "None of these"
+    correct_answer: "To enable the agent to learn behavior from experience"
+  - id: 19
+    question: "Which of the following is NOT typically a step in the ML-Agents training pipeline?"
+    options:
+      - "Creating a scene"
+      - "Generating a build"
+      - "Compiling a shader"
+      - "Training the model"
+      - "None of these"
+    correct_answer: "Compiling a shader"
+  - id: 20
+    question: "In Unity ML-Agents, what file type is typically used to run a trained model?"
+    options:
+      - ".exe"
+      - ".py"
+      - ".onnx"
+      - ".unity"
+      - "None of these"
+    correct_answer: ".onnx"
+  - id: 21
+    question: "In Unity, which language is primarily used for scripting?"
+    options:
+      - "Java"
+      - "Python"
+      - "C#"
+      - "C++"
+      - "None of these"
+    correct_answer: "C#"
+  - id: 22
+    question: "Which C# structure is used to execute a block of code multiple times?"
+    options:
+      - "if statement"
+      - "loop"
+      - "switch"
+      - "try"
+      - "None of these"
+    correct_answer: "loop"
+  - id: 23
+    question: "What Unity feature allows you to reuse GameObjects like meteors or enemies?"
+    options:
+      - "Clones"
+      - "Templates"
+      - "Prefabs"
+      - "Instances"
+      - "None of these"
+    correct_answer: "Prefabs"
+  - id: 24
+    question: "What is the main purpose of a method in C#?"
+    options:
+      - "To display text on screen"
+      - "To repeat variables"
+      - "To organize code into reusable blocks"
+      - "To load assets from the store"
+      - "None of these"
+    correct_answer: "To organize code into reusable blocks"
+  - id: 25
+    question: "Which Unity input enables an object to jump when a key is pressed?"
+    options:
+      - "Input.GetAxis()"
+      - "Input.Touch()"
+      - "Input.GetKeyDown()"
+      - "Input.Swipe()"
+      - "None of these"
+    correct_answer: "Input.GetKeyDown()"
+  - id: 26
+    question: "What function allows the player camera to switch views in Unity?"
+    options:
+      - "SceneManager.LoadScene()"
+      - "Camera.main.Reset()"
+      - "Key-triggered camera switch"
+      - "Transform.Rotate()"
+      - "None of these"
+    correct_answer: "Key-triggered camera switch"
+  - id: 27
+    question: "In Unity, how can you show a 'boom' effect when a prefab hits the ground?"
+    options:
+      - "By enabling gravity"
+      - "By applying rigidbody"
+      - "By instantiating a particle system on impact"
+      - "By stopping the prefab"
+      - "None of these"
+    correct_answer: "By instantiating a particle system on impact"
+  - id: 28
+    question: "Which C# keyword is used to define a decision-making block in code?"
+    options:
+      - "loop"
+      - "for"
+      - "method"
+      - "if"
+      - "None of these"
+    correct_answer: "if"
+  - id: 29
+    question: "Which Unity tool helps in placing multiple prefabs with random behavior?"
+    options:
+      - "Game Manager"
+      - "Prefab Instantiator"
+      - "Random Angle Script"
+      - "Scene Builder"
+      - "None of these"
+    correct_answer: "Random Angle Script"
+  - id: 30
+    question: "What is the best way to keep code clean and modular in Unity C#?"
+    options:
+      - "Use loops everywhere"
+      - "Use lots of comments"
+      - "Create methods for repeated tasks"
+      - "Avoid variables"
+      - "None of these"
+    correct_answer: "Create methods for repeated tasks"
+  - id: 31
+    question: "Who is considered the inventor of the first multimedia VR device known as the Sensorama?"
+    options:
+      - "Stanley Weinbaum"
+      - "Palmer Luckey"
+      - "Morton Heilig"
+      - "Jaron Lanier"
+      - "None of these"
+    correct_answer: "Morton Heilig"
+  - id: 32
+    question: "What was the key contribution of the Aspen Movie Map developed by MIT in 1978?"
+    options:
+      - "Introduced first VR gloves"
+      - "Created the first VR arcade game"
+      - "Enabled a 'Surrogate Travel' experience using photographs"
+      - "Released a VR headset for gaming"
+      - "None of these"
+    correct_answer: "Enabled a 'Surrogate Travel' experience using photographs"
+  - id: 33
+    question: "Which company introduced the 'Cardboard' VR solution to make VR more affordable?"
+    options:
+      - "Sony"
+      - "Valve"
+      - "Facebook"
+      - "Google"
+      - "None of these"
+    correct_answer: "Google"
+  - id: 34
+    question: "Which VR headset was created by Palmer Luckey and later acquired by Facebook?"
+    options:
+      - "HTC Vive"
+      - "PlayStation VR"
+      - "Oculus Rift"
+      - "Google Cardboard"
+      - "None of these"
+    correct_answer: "Oculus Rift"
+  - id: 35
+    question: "Which of the following is NOT typically considered an advantage of using VR?"
+    options:
+      - "Immersive learning experiences"
+      - "Customizable simulations"
+      - "Safe training environments"
+      - "Guaranteed cost savings"
+      - "None of these"
+    correct_answer: "Guaranteed cost savings"
+  - id: 36
+    question: "Which industry uses VR to hold engineering reviews earlier in the design process?"
+    options:
+      - "Education"
+      - "Healthcare"
+      - "Automotive"
+      - "Social Media"
+      - "None of these"
+    correct_answer: "Automotive"
+  - id: 37
+    question: "What is a major disadvantage associated with VR systems?"
+    options:
+      - "Highly immersive environments"
+      - "Affordable hardware costs"
+      - "Increased social interaction"
+      - "Simulator sickness in some users"
+      - "None of these"
+    correct_answer: "Simulator sickness in some users"
+  - id: 38
+    question: "Which device did Ivan Sutherland develop in 1968 that was one of the first AR/VR headsets?"
+    options:
+      - "Headsight"
+      - "EyePhone"
+      - "The Sword of Damocles"
+      - "Virtual Boy"
+      - "None of these"
+    correct_answer: "The Sword of Damocles"
+  - id: 39
+    question: "Which of the following VR applications helps train personnel in high-stress scenarios like policing?"
+    options:
+      - "Education"
+      - "Social networking"
+      - "Law enforcement"
+      - "Fitness"
+      - "None of these"
+    correct_answer: "Law enforcement"
+  - id: 40
+    question: "Which of the following best describes the Unity Editor?"
+    options:
+      - "A database management tool"
+      - "An IDE for Java development"
+      - "A development environment for creating VR applications"
+      - "A simulation software for real-time physics only"
+      - "None of these"
+    correct_answer: "A development environment for creating VR applications"

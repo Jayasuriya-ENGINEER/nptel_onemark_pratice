@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unity ML-Agents Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Welcome Screen -->
+    <div id="welcomeScreen" class="screen active">
+        <div class="container">
+            <div class="welcome-card">
+                <div class="icon-wrapper">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                    </svg>
+                </div>
+                <h1>Unity ML-Agents Quiz</h1>
+                <p class="welcome-description">Test your knowledge on Unity ML-Agents, VR Development, and 3D Modeling with Blender!</p>
+                <div class="quiz-info">
+                    <div class="info-item">
+                        <span class="info-label">Questions</span>
+                        <span class="info-value">40</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Options per Question</span>
+                        <span class="info-value">5</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Duration</span>
+                        <span class="info-value">Untimed</span>
+                    </div>
+                </div>
+                <button id="startBtn" class="btn btn--primary btn--lg">Start Quiz</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quizScreen" class="screen">
+        <!-- Progress Header -->
+        <div class="progress-header">
+            <div class="container">
+                <div class="progress-info">
+                    <span class="question-counter">Question <span id="currentQuestion">1</span> of <span id="totalQuestions">40</span></span>
+                    <span class="answered-counter"><span id="answeredCount">0</span> answered</span>
+                </div>
+                <div class="progress-bar-container">
+                    <div id="progressBar" class="progress-bar"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Question Content -->
+        <div class="container quiz-container">
+            <div class="question-card">
+                <h2 id="questionText" class="question-text"></h2>
+                <div id="optionsContainer" class="options-container"></div>
+            </div>
+
+            <!-- Navigation -->
+            <div class="navigation-buttons">
+                <button id="prevBtn" class="btn btn--outline">← Previous</button>
+                <button id="nextBtn" class="btn btn--primary">Next →</button>
+                <button id="submitBtn" class="btn btn--primary" style="display: none;">View Results</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Results Screen -->
+    <div id="resultsScreen" class="screen">
+        <div class="container">
+            <div class="results-card">
+                <div class="results-header">
+                    <div class="score-circle">
+                        <svg class="score-ring" width="160" height="160">
+                            <circle class="score-ring-bg" cx="80" cy="80" r="70"></circle>
+                            <circle id="scoreRingProgress" class="score-ring-progress" cx="80" cy="80" r="70"></circle>
+                        </svg>
+                        <div class="score-content">
+                            <div id="scorePercentage" class="score-percentage">0%</div>
+                            <div class="score-label">Score</div>
+                        </div>
+                    </div>
+                    <h2>Quiz Complete!</h2>
+                    <div class="results-summary">
+                        <div class="summary-item summary-correct">
+                            <span class="summary-value" id="correctCount">0</span>
+                            <span class="summary-label">Correct</span>
+                        </div>
+                        <div class="summary-item summary-incorrect">
+                            <span class="summary-value" id="incorrectCount">0</span>
+                            <span class="summary-label">Incorrect</span>
+                        </div>
+                        <div class="summary-item summary-total">
+                            <span class="summary-value" id="totalCount">40</span>
+                            <span class="summary-label">Total</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="results-details">
+                    <h3>Answer Review</h3>
+                    <div id="reviewContainer" class="review-container"></div>
+                </div>
+
+                <button id="retryBtn" class="btn btn--primary btn--lg">Retry Quiz</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
